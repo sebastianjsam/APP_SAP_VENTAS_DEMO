@@ -1,0 +1,19 @@
+name: Algo no funciona
+description: Reporta un error o algo confuso en la demo
+title: "[Problema] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: que
+    attributes:
+      label: ¿Qué pasó?
+      description: Qué hiciste, qué esperabas y qué ocurrió en cambio. Si puedes, adjunta una captura.
+    validations:
+      required: true
+  - type: input
+    id: dispositivo
+    attributes:
+      label: Dispositivo y navegador
+      placeholder: "Ejemplo: Android 14, Chrome"
+    validations:
+      required: true

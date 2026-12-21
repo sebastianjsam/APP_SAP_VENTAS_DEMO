@@ -1,0 +1,38 @@
+name: Idea o comentario
+description: Cuéntame qué te pareció la demo o qué le agregarías
+title: "[Idea] "
+labels: ["idea"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gracias por probar la demo. No incluyas datos reales de tu empresa ni de clientes: la demo usa datos ficticios.
+  - type: dropdown
+    id: perfil
+    attributes:
+      label: ¿Cuál es tu relación con SAP Business One?
+      options:
+        - Vendedor o usuario de ventas
+        - Consultor o partner SAP
+        - Desarrollador
+        - Dueño o gerente de una empresa
+        - Otro
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Tu idea o comentario
+      description: Qué agregarías, quitarías o cambiarías, y por qué.
+    validations:
+      required: true
+  - type: textarea
+    id: contexto
+    attributes:
+      label: ¿Cómo lo resuelves hoy?
+      description: Con SAP, Excel, WhatsApp u otra herramienta (opcional).
+  - type: input
+    id: dispositivo
+    attributes:
+      label: Dispositivo y navegador
+      placeholder: "Ejemplo: iPhone 14, Safari"
