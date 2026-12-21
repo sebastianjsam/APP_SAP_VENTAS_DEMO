@@ -1,6 +1,6 @@
-# Toma de pedidos para SAP Business One — demo
+# Ordenix SAP — demo
 
-Prueba de concepto de una app de toma de pedidos para vendedores que trabajan con **SAP Business One**. Esta es una **demostración con datos ficticios**: se abre en el navegador y no se conecta a ningún SAP real.
+**Ordenix SAP** es una prueba de concepto de una app de toma de pedidos para vendedores que trabajan con **SAP Business One**. Esta es una **demostración con datos ficticios**: se abre en el navegador y no se conecta a ningún SAP real.
 
 **Probar la demo:** https://sebastianjsam.github.io/APP_SAP_VENTAS_DEMO/
 
@@ -11,8 +11,10 @@ Estoy buscando opiniones y nuevas ideas. Si la pruebas, cuéntame qué te pareci
 1. Abre el enlace de arriba en el navegador del teléfono (Chrome, Safari, Edge o Firefox).
 2. Toca **Entrar a la demo**. El usuario viene escrito (`vendedor01`).
 3. Opcional, para usarla como una app:
-   - **Android (Chrome):** menú ⋮ → *Añadir a la pantalla de inicio*.
-   - **iPhone (Safari):** botón Compartir → *Añadir a inicio*.
+   - **Android:** en la misma pantalla de entrada pulsa **Descargar Ordenix SAP (APK)** e instálalo. Android te pedirá permitir instalar desde el navegador (es normal con un archivo fuera de Play Store). También sirve *Añadir a la pantalla de inicio* desde Chrome.
+   - **iPhone (Safari):** botón Compartir → *Añadir a inicio* (iOS no instala APK).
+
+El APK es una versión de demostración sin firma de tienda. Para actualizarlo, desinstala la anterior antes de instalar la nueva.
 
 La primera carga tarda unos segundos porque descarga la app completa. Funciona mejor en vertical, pero también se adapta a tablet y escritorio.
 
