@@ -1,0 +1,8 @@
+Fuente Inter
+Copyright (c) 2016 The Inter Project Authors (https://github.com/rsms/inter)
+
+Licenciada bajo la SIL Open Font License, Version 1.1.
+Texto completo: https://openfontlicense.org
+
+Los archivos Inter-*.ttf de esta carpeta son los mismos que sirve Google Fonts
+y se incluyen en la app para que no descargue la tipografía de Internet.
